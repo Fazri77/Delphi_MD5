@@ -1,0 +1,23 @@
+program Project5;
+
+uses
+  Vcl.Forms,
+  UDM in 'UDM.pas' {DM: TDataModule},
+  Ulogin in 'Ulogin.pas' {Flogin},
+  Umain in 'Umain.pas' {Fmain},
+  MyFunction in 'MyFunction.pas',
+  Ulistbarang in 'Ulistbarang.pas' {Form1},
+  UBarang in 'UBarang.pas' {Form2};
+
+{$R *.res}
+
+begin
+  Application.Initialize;
+  Application.MainFormOnTaskbar := True;
+  Application.CreateForm(TFlogin, Flogin);
+  Application.CreateForm(TFmain, Fmain);
+  Application.CreateForm(TDM, DM);
+  Application.CreateForm(TForm1, Form1);
+  Application.CreateForm(TForm2, Form2);
+  Application.Run;
+end.

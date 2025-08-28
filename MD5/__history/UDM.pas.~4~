@@ -1,0 +1,42 @@
+unit UDM;
+
+interface
+
+uses
+  System.SysUtils, System.Classes, Data.DB, MemDS, DBAccess, Uni, UniProvider,
+  MySQLUniProvider;
+
+type
+  TDM = class(TDataModule)
+    UniConnection1: TUniConnection;
+    MySQLUniProvider1: TMySQLUniProvider;
+    Qtemp: TUniQuery;
+    Qbarang: TUniQuery;
+    DBbarang: TDataSource;
+    Qbarangid: TIntegerField;
+    Qbarangkode_barang: TStringField;
+    Qbarangnama_barang: TStringField;
+    Qbarangdeskripsi: TStringField;
+    Qbarangsatuan: TStringField;
+    Qbarangstokawal: TFloatField;
+    Qbarangstokmin: TFloatField;
+    Qbaranghargajual: TFloatField;
+    Qbarangflg_aktif: TSmallintField;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  DM: TDM;
+
+implementation
+
+{%CLASSGROUP 'Vcl.Controls.TControl'}
+
+uses Ulistbarang, UBarang, MyFunction;
+
+{$R *.dfm}
+
+end.

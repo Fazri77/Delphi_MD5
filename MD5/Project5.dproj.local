@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/01/20 11:08:32.000.188,=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/04/16 18:34:21.000.006,=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/04/16 18:34:51.000.273,=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2025/04/16 18:41:35.000.438,=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/04/16 18:44:46.000.334,=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2025/04/16 18:50:07.000.002,C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Uuser.dfm=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit3.dfm</Transaction>
+    <Transaction>2025/04/16 18:50:07.000.002,C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Uuser.pas=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2025/04/16 18:50:52.000.414,=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2025/04/16 18:51:20.000.562,C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Umain.pas=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit3.pas</Transaction>
+    <Transaction>2025/04/16 18:51:20.000.562,C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Umain.dfm=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit3.dfm</Transaction>
+    <Transaction>2025/04/16 18:52:40.000.503,C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\UDM.dfm=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025/04/16 18:52:40.000.503,C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\UDM.pas=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/04/16 18:56:04.000.537,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Umain.dfm=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Umain.dfm</Transaction>
+    <Transaction>2025/04/16 18:56:04.000.537,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Umain.pas=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Umain.pas</Transaction>
+    <Transaction>2025/04/16 18:56:07.000.254,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Uuser.pas=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Uuser.pas</Transaction>
+    <Transaction>2025/04/16 18:56:07.000.254,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Uuser.dfm=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Uuser.dfm</Transaction>
+    <Transaction>2025/04/16 18:56:09.000.572,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\UDM.dfm=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\UDM.dfm</Transaction>
+    <Transaction>2025/04/16 18:56:09.000.572,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\UDM.pas=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\UDM.pas</Transaction>
+    <Transaction>2025/04/16 18:56:11.000.868,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Project5.dproj=C:\Users\ThinkPad\OneDrive\문서\Embarcadero\Studio\Projects\Project5.dproj</Transaction>
+    <Transaction>2025/04/16 19:11:39.000.706,=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Unit1.pas</Transaction>
+    <Transaction>2025/04/16 19:12:46.000.747,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Unit1.pas=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\MyFunction.pas</Transaction>
+    <Transaction>2025/04/16 19:32:38.000.833,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Uuser.dfm=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Ulogin.dfm</Transaction>
+    <Transaction>2025/04/16 19:32:38.000.833,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Uuser.pas=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Ulogin.pas</Transaction>
+    <Transaction>2025/04/26 14:49:37.000.858,=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Unit1.pas</Transaction>
+    <Transaction>2025/04/26 15:55:39.000.119,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Ulistbarang.dfm=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Unit1.dfm</Transaction>
+    <Transaction>2025/04/26 15:55:39.000.119,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Ulistbarang.pas=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Unit1.pas</Transaction>
+    <Transaction>2025/04/26 15:55:48.000.225,=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Unit2.pas</Transaction>
+    <Transaction>2025/04/26 15:56:03.000.987,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\UBarang.dfm=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Unit2.dfm</Transaction>
+    <Transaction>2025/04/26 15:56:03.000.987,C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\UBarang.pas=C:\Users\ThinkPad\OneDrive\문서\S.1\klmpk 4\MD5\Unit2.pas</Transaction>
+  </Transactions>
+	<ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="MyFunction.pas"/>
+    <File Path="UDM.pas"/>
+    <File Path="UDM.dfm"/>
+    <File Path="Ulogin.pas"/>
+    <File Path="Ulogin.dfm"/>
+    <File Path="Umain.pas"/>
+    <File Path="Umain.dfm"/>
+    <File Path="Ulistbarang.pas"/>
+    <File Path="Ulistbarang.dfm"/>
+    <File Path="UBarang.pas"/>
+    <File Path="UBarang.dfm"/>
+  </ProjectSortOrder>
+</BorlandProject>

@@ -1,0 +1,85 @@
+object DM: TDM
+  Height = 1080
+  Width = 1440
+  PixelsPerInch = 144
+  object UniConnection1: TUniConnection
+    ProviderName = 'MySQL'
+    Port = 3306
+    Database = 'pos klmpk 4'
+    Username = 'root'
+    Server = 'localhost'
+    Connected = True
+    Left = 96
+    Top = 24
+  end
+  object MySQLUniProvider1: TMySQLUniProvider
+    Left = 256
+    Top = 24
+  end
+  object Qtemp: TUniQuery
+    Connection = UniConnection1
+    Left = 88
+    Top = 160
+  end
+  object Qbarang: TUniQuery
+    Connection = UniConnection1
+    SQL.Strings = (
+      'SELECT * FROM barang'
+      '&WHERE'
+      '&ORDERBY')
+    Active = True
+    Left = 240
+    Top = 160
+    MacroData = <
+      item
+        Name = 'WHERE'
+      end
+      item
+        Name = 'ORDERBY'
+      end>
+    object Qbarangid: TIntegerField
+      AutoGenerateValue = arAutoInc
+      FieldName = 'id'
+    end
+    object Qbarangkode_barang: TStringField
+      FieldName = 'kode_barang'
+      Required = True
+    end
+    object Qbarangnama_barang: TStringField
+      FieldName = 'nama_barang'
+      Required = True
+      Size = 100
+    end
+    object Qbarangdeskripsi: TStringField
+      FieldName = 'deskripsi'
+      Required = True
+      Size = 250
+    end
+    object Qbarangsatuan: TStringField
+      FieldName = 'satuan'
+      Required = True
+      Size = 10
+    end
+    object Qbarangstokawal: TFloatField
+      FieldName = 'stokawal'
+      Required = True
+    end
+    object Qbarangstokmin: TFloatField
+      FieldName = 'stokmin'
+      Required = True
+    end
+    object Qbaranghargajual: TFloatField
+      FieldName = 'hargajual'
+      Required = True
+    end
+    object Qbarangflg_aktif: TSmallintField
+      FieldName = 'flg_aktif'
+      Required = True
+    end
+  end
+  object DBbarang: TDataSource
+    DataSet = Qbarang
+    Left = 336
+    Top = 160
+  end
+end

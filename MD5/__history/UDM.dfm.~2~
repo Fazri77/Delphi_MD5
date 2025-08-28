@@ -1,0 +1,24 @@
+object DM: TDM
+  Height = 1080
+  Width = 1440
+  PixelsPerInch = 144
+  object UniConnection1: TUniConnection
+    ProviderName = 'MySQL'
+    Port = 3306
+    Database = 'pos klmpk 4'
+    Username = 'root'
+    Server = 'localhost'
+    Connected = True
+    Left = 248
+    Top = 96
+  end
+  object MySQLUniProvider1: TMySQLUniProvider
+    Left = 408
+    Top = 96
+  end
+  object Qtemp: TUniQuery
+    Connection = UniConnection1
+    Left = 256
+    Top = 272
+  end
+end

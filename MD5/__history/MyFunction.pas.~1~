@@ -1,0 +1,28 @@
+unit MyFunction;
+
+interface
+uses SysUtils,Variants,Forms,Windows,Controls,StdCtrls,ComCtrls,messages,Classes,Dialogs,
+Graphics,IdHashMessageDigest,IdHash,DateUtils, UDM;
+
+function getmd5 (SourceString: string) : string;
+
+var
+cNamaUser, cAkses, cPassSHA1, cPass, HakAkses, PIC, cUser_id : string;
+
+implementation
+
+(*function read htm15*)
+function getmd5 (sourceString: string) : string;
+var
+md5: TIdHashMessageDigest5;
+begin
+  result := '';
+  md5 := TIdHashMessageDigest5.Create;
+  try
+    result :=AnsiLowerCase (md5.HashStringAsHex(SourceString)) ;
+  finally
+     FreeAndNil (md5);
+  end;
+end;
+
+end.
